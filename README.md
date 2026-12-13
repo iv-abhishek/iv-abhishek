@@ -24,25 +24,34 @@
 - 🐦 I post about **AI, quantum and blockchain** on X as [@iv_abhishek](https://x.com/iv_abhishek). Come say hi.
 - 📍 Lucknow, India
 
+### Open source
+
+Free for everyone, built for problems I hit myself.
+
+| Project | What it does |
+|---|---|
+| [**Kenni DSC Signer**](https://github.com/iv-abhishek/kenni-dsc-signer) | Sign PDFs on a Mac with any USB DSC token (ProxKey and other Indian brands). No Windows, no Acrobat. DMG on the releases page |
+| [**Kenni Unarchiver**](https://github.com/iv-abhishek/kenni-unarchiver) | Open RAR, 7z and ZIP files on a Mac, including password-protected ones, and create encrypted 7z/ZIP archives |
+
 ### What I'm building
 
 | Project | What it does | Status |
 |---|---|---|
+| **Kenni** | An offline voice assistant for Mac and iPhone: dictation in English, Hindi and Hinglish, writing help and hands-free Mac control | In App Store review |
+| **KeyMax** | An iOS keyboard that fixes your English grammar as you type and explains why | TestFlight beta |
+| **Manasveda** | Daily Moon status, kundali and an emotional check-in, with every calculation shown. *चन्द्रमा मनसो जातः* | [TestFlight beta](https://testflight.apple.com/join/pBnsZKvQ) |
 | **Sandarbh.ai** | A bilingual AI assistant for Uttar Pradesh Government Orders (Shasanadesh) | In development |
 | **GeM Intelligence** | Procurement insights for bidders on the Government e-Marketplace | In development |
-| **Keymax** | An iOS keyboard that fixes your English grammar as you type and explains why | TestFlight beta |
+| **Kenni Connect** | A WhatsApp CRM for local businesses, in English and Hindi | In development |
 | **Duely** | An iOS app that keeps track of credit card due dates privately, on your phone | In development |
-| **Kenni** | An offline voice assistant for Mac: dictation, writing help and Mac control | In development |
-| **K12Labs** | Interactive science simulations and an LMS for school curricula | In development |
-| **Adhita AI** | A complete learning stack for e-ink and regular tablets: personalised adaptive learning, e-book reader and store, notes, dictionary, *Ask Adhita* AI tutor, device management and a classroom hub for smart panels | In development |
 | **Billei** | Two apps for bills. Shopkeepers make a bill by snapping a photo of the product box, and buyers keep all their bills in one cloud vault with a spending dashboard | In development |
-| **SignKey** | Solving DSC on Mac: sign PDFs with any USB DSC token (ProxKey and other Indian brands), coming to the Mac App Store | In development |
-| **DualDesk** | Run Windows on your Mac. A fast virtual machine app for Apple Silicon | In development |
+| **K12Labs** | Interactive science simulations and an LMS for school curricula | In development |
+| **Adhita AI** | A complete learning stack for e-ink and regular tablets: adaptive learning, e-book reader and store, notes, dictionary, *Ask Adhita* AI tutor, device management and a classroom hub for smart panels | In development |
 
 ### Tech I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=swift,python,js,ts,react,nodejs,unity,cs,html,css,mysql,mongodb,git,github,vscode&perline=15" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=swift,python,js,ts,react,nodejs,flutter,dart,unity,cs,html,css,mysql,mongodb,git,github,vscode&perline=15" alt="Tech stack" />
 </p>
 
 ### GitHub stats
