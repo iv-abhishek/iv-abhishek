@@ -38,7 +38,7 @@ Free for everyone, built for problems I hit myself.
 | Project | What it does | Status |
 |---|---|---|
 | **Kenni** | An offline voice assistant for Mac and iPhone: dictation in English, Hindi and Hinglish, writing help and hands-free Mac control | ⏳ Waiting for App Store review |
-| **KeyMax** | An iOS keyboard that fixes your English grammar as you type and explains why | ✅ Live on the App Store |
+| **KeyMax** | An iOS keyboard that fixes your English grammar as you type and explains why | ✅ [Live on the App Store](https://apps.apple.com/in/app/keymax/id6838215309) |
 | **Manasveda** | Daily Moon status, kundali and an emotional check-in, with every calculation shown. *चन्द्रमा मनसो जातः* | [TestFlight beta](https://testflight.apple.com/join/pBnsZKvQ) |
 | **Sandarbh.ai** | A bilingual AI assistant for Uttar Pradesh Government Orders (Shasanadesh) | In development |
 | **GeM Intelligence** | Procurement insights for bidders on the Government e-Marketplace | In development |
