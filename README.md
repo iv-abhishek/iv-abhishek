@@ -42,7 +42,7 @@ Free for everyone, built for problems I hit myself.
 | **Manasveda** | Daily Moon status, kundali and an emotional check-in, with every calculation shown. *चन्द्रमा मनसो जातः* | [TestFlight beta](https://testflight.apple.com/join/pBnsZKvQ) |
 | **Sandarbh.ai** | A bilingual AI assistant for Uttar Pradesh Government Orders (Shasanadesh) | In development |
 | **GeM Intelligence** | Procurement insights for bidders on the Government e-Marketplace | In development |
-| **Kenni Connect** | A WhatsApp CRM for local businesses, in English and Hindi | In development |
+| **Kenni Connect** | A WhatsApp CRM for local businesses, in English and Hindi | 🟢 Live (hosted) |
 | **Duely** | An iOS app that keeps track of credit card due dates privately, on your phone | In development |
 | **Billei** | Two apps for bills. Shopkeepers make a bill by snapping a photo of the product box, and buyers keep all their bills in one cloud vault with a spending dashboard | In development |
 | **K12Labs** | Interactive science simulations and an LMS for school curricula | In development |
