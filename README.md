@@ -9,7 +9,7 @@
   <a href="https://x.com/iv_abhishek"><img src="https://img.shields.io/badge/Follow-@iv__abhishek-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow @iv_abhishek on X" /></a>
   <a href="https://www.linkedin.com/in/iv-abhishek"><img src="https://img.shields.io/badge/LinkedIn-iv--abhishek-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/iv.abhishek"><img src="https://img.shields.io/badge/Instagram-iv.abhishek-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:adder.neo@gmail.com"><img src="https://img.shields.io/badge/Email-adder.neo@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:abhishek.iv.srivastava@gmail.com"><img src="https://img.shields.io/badge/Email-abhishek.iv.srivastava@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -65,5 +65,5 @@ Free for everyone, built for problems I hit myself.
 
 <p align="center">
   <i>Open to working together on AI for governance, EdTech and public-sector technology.</i><br/>
-  <a href="https://x.com/iv_abhishek">DM me on X</a> · <a href="https://www.instagram.com/iv.abhishek">Instagram</a> · <a href="mailto:adder.neo@gmail.com">adder.neo@gmail.com</a>
+  <a href="https://x.com/iv_abhishek">DM me on X</a> · <a href="https://www.instagram.com/iv.abhishek">Instagram</a> · <a href="mailto:abhishek.iv.srivastava@gmail.com">abhishek.iv.srivastava@gmail.com</a>
 </p>
